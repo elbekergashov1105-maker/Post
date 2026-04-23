@@ -1,0 +1,72 @@
+body{
+    /* background: url("../images/fonn.jpg") no-repeat center center fixed; */
+    background-size: cover;
+    background-color: rgb(183, 222, 194);
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    margin: 20px;
+}
+.navbar{
+    background-color: #41543e;
+    padding: 10px;
+    margin: 10px;
+}
+.navbar a{
+    color: rgb(255, 255, 255);
+    padding: 8px, 16px;
+    border-radius: 4px;
+}
+.navbar a:hover{
+    background-color: #555555;
+    color: rgb(56, 45, 115);
+}
+.nomi{
+    color: #333;
+    font-size: 24px;
+    text-align: center;
+}
+.counter-container{
+    margin-top: 20px;
+    text-align: center;
+}
+#counter{
+    font-size: 48px;
+    color: brown;
+}
+button{
+    padding: 10px, 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: rgb(33, 19, 233);
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+button:hover{
+    background-color: rgb(13, 14, 88);
+}
+.post{
+    background-color: rgb(27, 180, 164);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.post h2{
+    margin-top: 0;
+    text-align: center;
+}
+.post p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+.post small{
+    display: block;
+    margin-top: 10px;
+    color: #666;
+    text-align: right;
+}
+
+.student{
+    text-align: center;
+    color: rgb(79, 50, 105);
+}
+

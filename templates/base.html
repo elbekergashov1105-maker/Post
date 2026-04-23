@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" href="{% static 'images/logo.jpg' %}">
+    <title>{% block title %} My site {% endblock %}</title>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/"><button type="submit">Home</button></a>
+        <a href="{% url 'about' %}"><button type="submit">About</button></a>    
+        <a href="/content/"><button type="submit">Content</button></a>
+        <a href="{% url 'post_list' %}"><button type="submit">Post</button></a>
+        <a href="{% url 'student' %}"><button type="submit">Student</button></a>
+    </nav>
+    <hr>
+    {% block content %}
+    {% endblock %}
+    <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>

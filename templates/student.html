@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %} Students {% endblock %}
+
+{% block content %}
+    {% for student in students %}
+        <div class="student">
+            <h2>{{ student.first_name }} {{ student.last_name }}</h2>
+            <p>Age: {{ student.age }}</p>
+            <p>Course: {{ student.course }}</p>
+            <p>GPA: {{ student.gpa }}</p>
+        </div>
+    {% endfor %}
+{% endblock %}

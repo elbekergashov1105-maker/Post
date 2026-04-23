@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+
+{% block title %} Home Page {% endblock %}
+
+{% block content %}
+<a href="{% url 'post_update' post.pk %}" style="color: rgb(197, 188, 188)"><button type="submit">Postni yangilash</button></a><br><br>
+<a href="{% url 'post_delete' post.pk %}" style="color: rgb(197, 188, 188)"><button type="submit">Postni o'chirish</button></a><br><br>
+
+        <div class="post" style="background-color: rgb(170, 223, 54);">
+            <h2>{{ post.title }}</h2>
+            <p>{{ post.content }}</p>
+            <small>Yaratuvchi:    {{ post.author }}    Yaratilgan vaqti: {{ post.created_at }}</small>
+        </div>
+{% endblock %}
